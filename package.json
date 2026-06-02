@@ -1,0 +1,14 @@
+{
+  "name": "arendusassistent",
+  "version": "0.1.0",
+  "description": "TAK25 — arendusassistendi veebirakendus (initialiseerimisel)",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "vitest": "^4"
+  }
+}
